@@ -1,0 +1,62 @@
+[
+  {
+    "file": "/content/brfn_ai/Rotten/Apple__Rotten__Screen Shot 2018-06-08 at 2.35.32 PM.png",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.9773
+  },
+  {
+    "file": "/content/brfn_ai/Rotten/Apple__Rotten__rotated_by_30_Screen Shot 2018-06-08 at 2.45.44 PM.png",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.9781
+  },
+  {
+    "file": "/content/brfn_ai/Healthy/Mango__Healthy__320.jpg",
+    "true_label": "Healthy",
+    "predicted_label": "Healthy",
+    "rotten_probability": 0.0316
+  },
+  {
+    "file": "/content/brfn_ai/Rotten/Banana__Rotten__Screen Shot 2018-06-12 at 9.07.19 PM.png",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.999
+  },
+  {
+    "file": "/content/brfn_ai/Rotten/Orange__Rotten__saltandpepper_Screen Shot 2018-06-12 at 11.44.39 PM.png",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.9611
+  },
+  {
+    "file": "/content/brfn_ai/Rotten/Banana__Rotten__translation_Screen Shot 2018-06-12 at 9.05.37 PM.png",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.9979
+  },
+  {
+    "file": "/content/brfn_ai/Rotten/Banana__Rotten__rottenBanana (530).jpg",
+    "true_label": "Rotten",
+    "predicted_label": "Rotten",
+    "rotten_probability": 0.9996
+  },
+  {
+    "file": "/content/brfn_ai/Healthy/Mango__Healthy__664.jpg",
+    "true_label": "Healthy",
+    "predicted_label": "Healthy",
+    "rotten_probability": 0.2372
+  },
+  {
+    "file": "/content/brfn_ai/Healthy/Tomato__Healthy__freshTomato (294).png",
+    "true_label": "Healthy",
+    "predicted_label": "Healthy",
+    "rotten_probability": 0.0092
+  },
+  {
+    "file": "/content/brfn_ai/Healthy/Banana__Healthy__rotated_by_45_Screen Shot 2018-06-12 at 9.58.16 PM.png",
+    "true_label": "Healthy",
+    "predicted_label": "Healthy",
+    "rotten_probability": 0.0088
+  }
+]

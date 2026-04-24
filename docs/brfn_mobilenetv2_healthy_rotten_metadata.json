@@ -1,0 +1,33 @@
+{
+  "model_name": "brfn_mobilenetv2_healthy_rotten",
+  "task": "binary image classification",
+  "classes": [
+    "Healthy",
+    "Rotten"
+  ],
+  "label_mapping": {
+    "Healthy": 0,
+    "Rotten": 1
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "channels": 3,
+  "preprocessing": "tensorflow.keras.applications.mobilenet_v2.preprocess_input",
+  "architecture": "MobileNetV2 + GlobalAveragePooling + Dropout(0.2) + Dense(1, sigmoid)",
+  "frozen_backbone": true,
+  "train_samples": 20503,
+  "val_samples": 4390,
+  "test_samples": 4392,
+  "val_accuracy": 0.9451025128364563,
+  "test_accuracy": 0.9417122006416321,
+  "val_loss": 0.14897213876247406,
+  "test_loss": 0.15295428037643433,
+  "notes": [
+    "Dataset merged from produce-specific folders into binary Healthy/Rotten classes.",
+    "Two WEBP files were excluded from test evaluation and four from validation clean evaluation due to pipeline format handling.",
+    "Model is binary Healthy/Rotten, not direct A/B/C grading."
+  ],
+  "saved_model_path": "/content/drive/MyDrive/Colab Notebooks/brfn_mobilenetv2_healthy_rotten.keras"
+}
